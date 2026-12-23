@@ -7,8 +7,8 @@
     "license": "MIT",
     "require": {
         "php": "^8.3",
-        "gacela-project/gacela": "^2.6.1",
-        "gacela-project/gacela-env-config-reader": "^0.4",
+        "gacela-project/gacela": "^2.9",
+        "gacela-project/gacela-env-config-reader": "^0.5",
         "laravel/framework": "^12.0",
         "laravel/octane": "^2.20",
         "laravel/sanctum": "^4.0",
@@ -72,7 +72,7 @@
         "preferred-install": "dist",
         "sort-packages": true,
         "platform": {
-            "php": "8.3"
+            "php": "8.3.38"
         },
         "allow-plugins": {
             "php-http/discovery": true

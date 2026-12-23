@@ -19,8 +19,8 @@ return [
     'app_root_dir' => null,
 
     // Where Gacela writes its caches. Null leaves Gacela's own default in place,
-    // which is the *system temp directory* -- not somewhere under the app. On a
-    // deploy point this at storage: 'cache_dir' => storage_path('framework/gacela').
+    // which is `.gacela/cache` under the app root. On a deploy point this at
+    // storage: 'cache_dir' => storage_path('framework/gacela').
     'cache_dir' => null,
 
     // Enable the on-disk resolution cache. Null leaves Gacela's own default in

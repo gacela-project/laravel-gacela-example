@@ -4,7 +4,7 @@ A small, runnable showcase of how to build **[Gacela](https://gacela-project.com
 [Laravel](https://laravel.com/) 12 application**. If you have never seen Gacela before, this README is
 meant to get you productive in a few minutes.
 
-> **Stack:** Laravel 12 · Gacela 2.6 · Octane · PHP 8.3+ · Vite · PHPStan (larastan) · Pint
+> **Stack:** Laravel 12 · Gacela 2.9 · Octane · PHP 8.3+ · Vite · PHPStan (larastan) · Pint
 
 ## What is Gacela?
 
@@ -70,8 +70,8 @@ about before a deploy:
 
 - `file_cache` is **off**, which is Gacela's own default. Turn it on in production and `artisan
   optimize` writes Gacela's resolution cache alongside Laravel's.
-- `cache_dir` defaults to the **system temp directory**, not somewhere under the app. If you enable
-  `file_cache`, point this at `storage_path('framework/gacela')`.
+- `cache_dir` defaults to `.gacela/cache` under the app root. If you enable `file_cache`, point this at
+  `storage_path('framework/gacela')`, next to Laravel's own caches.
 
 An unknown or mistyped key fails at boot naming the key — Laravel has no compile step where a
 validated config tree could catch it.
